@@ -1,1 +1,1 @@
-we discussed on git operations in SalesForce DevOps 
+SalesForce DevOps 2.0
