@@ -1,3 +1,5 @@
 Hi, I am getting trained from Techzy.
 
 Training is provided by Qayyum bhai.
+
+//Yesterday we learned about Cherry-pick command.
